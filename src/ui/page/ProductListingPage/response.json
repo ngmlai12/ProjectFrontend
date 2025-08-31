@@ -1,0 +1,51 @@
+[
+  {
+    "pid": 1,
+    "name": "有心人",
+    "imageUrl": "https://cdn.hk01.com/di/media/images/dw/20250523/1002589306524536832962480.jpeg/3ccXpb0w9RcNZLwiUk9ETfixnckMWknw8he8pfIXvKU?v=w1920",
+    "price": 88.00,
+    "hasStock": true
+  },
+  {
+    "pid": 2,
+    "name": "光影芳華",
+    "imageUrl": "https://cdn-media.hktvmall.com/hktv-mms/HKTV/mms/uploadProductImage/7a69/f43b/0a99/dtvyrVRoQB20250704163923_515.jpg",
+    "price": 138.00,
+    "hasStock": true
+  },
+  {
+    "pid": 3,
+    "name": "Michael Jackson the Solo Years",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Sa8CvwUkL._SY445_SX342_.jpg",
+    "price": 210.00,
+    "hasStock": true
+  },
+  {
+    "pid": 4,
+    "name": "G-Dragon: The King of K-pop (Kpop Idol A to Z)",
+    "imageUrl": "https://m.media-amazon.com/images/I/512fxcuxFEL.jpg",
+    "price": 62.00,
+    "hasStock": true
+  },
+  {
+    "pid": 5,
+    "name": "skmt 坂本龍一是誰",
+    "imageUrl": "https://s2.eslite.com/unsafe/fit-in/x900/s.eslite.com/upload/product/o/2682376907008/20230511053726986760.jpg",
+    "price": 112.00,
+    "hasStock": true
+  },
+  {
+    "pid": 6,
+    "name": "久石讓音樂手記",
+    "imageUrl": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1749935028i/55448648.jpg",
+    "price": 109.00,
+    "hasStock": true
+  },
+  {
+    "pid": 7,
+    "name": "Lady Gaga",
+    "imageUrl": "https://m.media-amazon.com/images/I/51wkyTDfxjL._SL350_.jpg",
+    "price": 499.00,
+    "hasStock": true
+  }
+]
